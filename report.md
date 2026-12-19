@@ -63,7 +63,7 @@ curl -X POST http://localhost:8000/mcp -d '{
         "listChanged": false
       },
       "resources": {
-        "listChanged": false,x
+        "listChanged": false,
         "subscribe": false
       },
       "tools": {
