@@ -51,7 +51,7 @@ def give_photos_by_coord(
         "year2": max_year,
         "distance": distance
     }
-    params = {key: val for k, v in params.items() if v is not None}
+    params = {key: val for key, val in params.items() if val is not None}
 
     req = requests.post(
         "https://api.pastvu.com/api2",
