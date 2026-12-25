@@ -40,16 +40,17 @@ python server.py
 
 там моделька несколько минут thinking, это можно пропустить :)
 
-## Амнямчики
+## Амнямчики. мяу.
 <table>
   <tr>
-    <td align="center"><img src="am1.png" width="100"></td>
-    <td align="center"><img src="am2.png" width="100"></td>
-    <td align="center"><img src="am3.png" width="100"></td>
+    <td align="center"><img src="am1.png" width="150"></td>
+    <td align="center"><img src="am2.png" width="150"></td>
+    <td align="center"><img src="am3.png" width="150"></td>
   </tr>
   <tr>
-    <td align="center">амням 1</td>
-    <td align="center">амням 2</td>
-    <td align="center">амням 3</td>
+    <td align="center">кусь ням в коробки</td>
+    <td align="center">новогодний. ёлка.</td>
+    <td align="center">амням исторический. <br> мой mcp юзает наверна)
+    </td>
   </tr>
 </table>
